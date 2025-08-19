@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 9dec4e4db44927145815e192775a1c49
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - TreeEnemy: {instanceID: 0}
+  - FireEnemy: {fileID: 8770125500084506133, guid: 27226b48eb3b7df4aa53cc3ee2c3838a, type: 3}
+  - WaterEnemy: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
